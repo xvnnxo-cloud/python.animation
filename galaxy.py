@@ -288,15 +288,6 @@ def main():
         else:
             screen.blit(pygame.transform.smoothscale(small, screen.get_size()), (0, 0))
 
-        txt = font.render(
-            f"fps {clock.get_fps():4.0f} | LPM obrot | kolko zoom | SPACJA auto: "
-            f"{'ON' if auto else 'OFF'} | R reset | F fullscreen",
-            True,
-            (150, 130, 150),
-        )
-        screen.blit(txt, (12, 10))
-        pygame.display.flip()
-
     pygame.quit()
     sys.exit()
 
